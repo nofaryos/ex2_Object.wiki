@@ -9,3 +9,10 @@ In addition this class contains adding a background to the game window, and disp
 
 3.openScreen- This class creates the login window, which contains an ID entry box, and a step number.
 In addition this class contains a background image for the login screen. In this class we implement the ActionListener where we add the text windows to get an ID and step number and the function listens at the click of a button thus opening the game window.
+
+The entrance screen contains ID entry boxes and a level where you want to play:
+![](https://github.com/nofaryos/ex2_Object/blob/master/wiki_images/Scr.png)
+
+A window showing the game board, left the timer and right the agent value. In addition, throughout the game you will see what the value of each Pokédor is:
+![](https://github.com/nofaryos/ex2_Object/blob/master/wiki_images/play1.png)
+
