@@ -99,9 +99,7 @@ the class allowed to display a graph, save it, run algorithms on it, and display
 we did functions like: print graph, add edge, add node and more.
 
 let us show you a Graph GUI example:
-
-
-
-
+![](https://github.com/nofaryos/ex2_Object/blob/master/wiki_images/graph.png)
 
 After that all, you have to read about the game. and than- let's play and have fun!!
+![](https://github.com/nofaryos/ex2_Object/blob/master/wiki_images/Scr.png)
